@@ -1,0 +1,41 @@
+.box{
+  display: flex;
+  height: 200px;
+  margin-top: 150px;
+  margin-left: 200px;
+  gap: 30px;
+}
+.left{
+ font-family: Arial, Helvetica, sans-serif;
+ color: rgb(116, 112, 112);
+ width: 450px;
+}
+.left p{
+ margin-bottom: 30px;
+ margin-top: 10px;
+}
+.price
+{
+    color: rgb(35, 73, 198);
+    cursor: pointer;
+}
+.price:hover
+{
+    color: rgb(116, 112, 112);
+}
+.left button:hover{
+     color: rgb(116, 112, 112);
+}
+.right{
+ display: flex;
+ color: rgb(116, 112, 112);
+margin-right: 200px;
+}
+.right img{
+    height: 100px;
+    width: 100px;
+}
+.right p{
+    font-size: small;
+    margin-top: 50px;
+}

@@ -1,0 +1,29 @@
+.trading-image img{
+    height: 400px;
+    width: 800px;
+    margin: 30px;
+    padding-left: 300px;
+}
+.about {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(116, 112, 112);
+}
+.about h3{
+    font-size: larger;
+}
+.btn{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: larger;
+    background-color: rgb(35, 73, 198);
+    color: white;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+}
+.btn:hover{
+    background-color: black;
+}

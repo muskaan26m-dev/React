@@ -1,0 +1,25 @@
+.Kite img{
+    margin-left: 200px;
+    margin-top: 25px;
+    border-radius: 2px;
+    gap: 20px;
+}
+.Kite{
+   background-color: rgba(135, 206, 250, 0.107);
+   height: 90px;
+}
+.Kite p
+{
+    height: 60px;
+    width: 700px;
+    margin-left: 430px;
+    margin-top: -30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.dash img{
+    height: 80px;
+    width: 150px;
+    margin-left: 1250px;
+    margin-top: -500px;
+    margin-bottom: 30px;
+}

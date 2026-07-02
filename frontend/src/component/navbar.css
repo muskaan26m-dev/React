@@ -1,0 +1,23 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 180px;
+}
+.navbar img{
+    width: 150px;
+    height: 70px;
+}
+.info{
+    display: flex;
+    gap: 60px;
+    padding-right: 200px;
+    color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.info:hover{
+    color:black;
+}
+.icon{
+    padding: 10px;
+}

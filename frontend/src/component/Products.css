@@ -1,0 +1,261 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.hero{
+    width:100%;
+    padding:80px 120px;
+}
+
+.heroTop{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.heroTop h1{
+    font-size:48px;
+    color:#424242;
+    margin-bottom:20px;
+}
+
+.heroTop p{
+    font-size:20px;
+    color:#666;
+}
+
+.hero hr{
+    margin-bottom:70px;
+    border:1px solid #e5e5e5;
+}
+
+.heroBottom{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.left{
+    width:50%;
+}
+
+.left img{
+    width:550px;
+    height:360px;
+}
+
+.right{
+    width:40%;
+}
+
+.right h2{
+    font-size:36px;
+    color:#424242;
+    margin-bottom:20px;
+}
+
+.right p{
+    font-size:18px;
+    color:#666;
+    line-height:30px;
+    margin-bottom:30px;
+}
+
+.links{
+    display:flex;
+    gap:35px;
+    margin-bottom:30px;
+}
+
+.links a{
+    text-decoration:none;
+    color:#387ed1;
+    font-size:18px;
+}
+
+.store{
+    display:flex;
+    gap:20px;
+}
+
+.store img{
+    width:150px;
+    height:48px;
+}
+.console{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:120px;
+}
+
+.consoleLeft{
+    width:40%;
+}
+
+.consoleLeft h2{
+    font-size:36px;
+    color:#424242;
+    margin-bottom:20px;
+}
+
+.consoleLeft p{
+    font-size:18px;
+    color:#666;
+    line-height:30px;
+    margin-bottom:25px;
+}
+
+.consoleLink a{
+    text-decoration:none;
+    color:#387ed1;
+    font-size:18px;
+}
+
+.consoleRight{
+    width:50%;
+    display:flex;
+    justify-content:flex-end;
+}
+
+.consoleRight img{
+    width:550px;
+    height:360px;
+    object-fit:cover;
+}
+.coin{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:120px;
+}
+.kiteConnect{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:120px;
+}
+
+.kiteLeft{
+    width:40%;
+}
+
+.kiteLeft h2{
+    font-size:36px;
+    color:#424242;
+    margin-bottom:20px;
+}
+
+.kiteLeft p{
+    font-size:18px;
+    color:#666;
+    line-height:30px;
+    margin-bottom:25px;
+}
+
+.kiteRight{
+    width:50%;
+    display:flex;
+    justify-content:flex-end;
+}
+
+.kiteRight img{
+    width:550px;
+    height:360px;
+    object-fit:contain;
+}
+.Varsity{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:120px;
+}
+.technology{
+    width:100%;
+    padding:100px 120px;
+}
+
+.topText{
+    text-align:center;
+    margin-bottom:90px;
+}
+
+.topText p{
+    font-size:20px;
+    color:#424242;
+}
+
+.topText a{
+    color:#387ed1;
+    text-decoration:none;
+}
+
+.heading{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.heading h1{
+    font-size:42px;
+    color:#424242;
+    margin-bottom:20px;
+}
+
+.heading p{
+    font-size:20px;
+    color:#666;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:70px 50px;
+}
+
+.productCard{
+    text-align:center;
+}
+
+.productCard img{
+    width:220px;
+    height:80px;
+    object-fit:contain;
+    border-radius:0;
+    margin-bottom:20px;
+}
+
+.productCard p{
+    font-size:17px;
+    color:#666;
+    line-height:28px;
+}
+
+.signupBtn{
+    text-align:center;
+    height: 65px;
+    width: 250px;
+    margin-top:80px;
+    margin-left: 400px;
+}
+
+.signupBtn button{
+    background:#387ed1;
+    color:white;
+    border:none;
+    padding:14px 35px;
+    font-size:18px;
+    border-radius:4px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.signupBtn button:hover{
+    background:#222;
+}
