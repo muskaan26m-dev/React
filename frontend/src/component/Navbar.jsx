@@ -1,11 +1,14 @@
 import React from 'react'
-import "./navbar.css";
-import About from './About';
+import "./navbar.css"
 import MenuIcon from '@mui/icons-material/Menu';
 import {Link} from "react-router-dom"
-import Products from './Products';
 import Signup from './Signup';
+import About from './About';
+import Product from './Product';
 import Pricing from './Pricing';
+import Support from './Support';
+
+
 const Navbar = () => {
   return (
     <div className='navbar'>
@@ -14,9 +17,9 @@ const Navbar = () => {
     <div className='info'>
         <p><Link to="/Signup">Signup</Link></p>
         <p> <Link to="/About">About</Link></p>
-        <p> <Link to="/Products">Product</Link></p>
-        <p> <Link to="/Pricing">Pricing</Link></p>
-        <p>Support</p>
+        <p><Link to = "/Product">Products</Link></p>
+        <p><Link to = "/Pricing">Pricing</Link></p>
+        <p><Link to = "/Support">Support</Link></p>
         <MenuIcon className='icon' />
     </div>          
     </div>

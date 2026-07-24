@@ -20,19 +20,20 @@
     height: 620px;
     color: rgba(27, 20, 20, 0.705);
     margin-left: 350px;
-    gap: 40px;
+    gap: 50px;
     margin-top: 100px;
 }
-.left{
+.LEFT{
       width: 400px;
       font-family: Arial, Helvetica, sans-serif;
       font-size: large;
+      
 }
-.ryt{
+.RIGHT{
         width: 400px;
         font-family: Arial, Helvetica, sans-serif;
         font-size: large;
-        margin-top: -13px;
+        margin-top: -1px;
 }
 .photos h1{
     font-family: Arial, Helvetica, sans-serif;
@@ -45,7 +46,7 @@
     margin-top: 50px;
     font-family: Arial, Helvetica, sans-serif;
     color: rgba(59, 55, 55, 0.848);
-    gap: 60px;
+    gap: 80px !important;
 }
 .l img{
    border-radius: 100%;
@@ -60,11 +61,47 @@
   height: 350px;
   width: 550px;
   font-size: large;
+  line-height: 1.75;
 }
 .box2{
-    margin-top: 250px;
-    border-radius: 100%;
-    height: 280px;
-    width: 300px;
+    display: flex;
+    margin-top: 300px;
+    gap: 150px;
+    padding-left: 190px;
 }
-   
+.box2 img{
+    border-radius: 100%;
+    height: 250px;
+    width: 280px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(59, 55, 55, 0.848);
+    gap: 60px;
+    
+}
+.box2 p{
+    text-align: center; 
+   padding-left: 20px;
+   font-family: Arial, Helvetica, sans-serif;
+   color: rgba(59, 55, 55, 0.848);
+}
+.box3{
+    display: flex;
+    margin-top: 80px;
+    gap: 150px;
+    padding-left: 190px;
+}
+.box3 img{
+    border-radius: 100%;
+    height: 250px;
+    width: 280px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(59, 55, 55, 0.848);
+    gap: 60px;
+    
+}
+.box3 p{
+    text-align: center; 
+   padding-left: 20px;
+   font-family: Arial, Helvetica, sans-serif;
+   color: rgba(59, 55, 55, 0.848);
+}

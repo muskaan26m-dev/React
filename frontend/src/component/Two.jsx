@@ -1,9 +1,10 @@
 import React from 'react'
 import './two.css'
+import Footer from './Footer'
 
 const Two = () => {
   return (
-    
+    <>
     <div className='box'>
        <div className='left'>
         <h4>Unbaetable pricing</h4>
@@ -19,7 +20,8 @@ const Two = () => {
          <p> Intraday and F&O</p>
        </div>
     </div>
-    
+    <Footer/>
+    </>
   )
 }
 

@@ -1,53 +1,74 @@
+.two-lines{
+    text-align: center;
+    height: 100px;
+    width: 600px;
+    margin-top: 200px;
+    margin-left: 450px;
+    font-size:large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.two-lines h2{
+    color: rgba(0, 0, 0, 0.714);
+}
+.two-lines p{
+     color: rgba(116, 112, 112, 0.847);
+}
 .charges{
-    width:100%;
-    padding:80px 120px;
+    display: flex; 
+    margin-top: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 200;
+    padding-left: 220px;
+    padding-right: 220px;
+    gap: 70px;
 }
-
-.charges>h2{
-    text-align:center;
-    font-size:42px;
-    color:#424242;
+.i-1{
+    height: 400px;
+    width: 350px;
+    text-align: center;
+    font-weight: 200;
 }
-
-.charges>p{
-    text-align:center;
-    font-size:20px;
-    color:#666;
-    margin-top:15px;
+.i-1 img{
+    height: 200px;
+    width: 300px;
 }
-
-.chargeimg{
-    margin-top:70px;
-    display:flex;
-    justify-content:space-between;
-    gap:40px;
+.i-1 h2{
+    color: rgba(0, 0, 0, 0.714);
 }
-
-
-.chargecard{
-    width:33%;
-    text-align:center;
+.i-1 p{
+      color: rgba(83, 80, 80, 0.847);
 }
-
-.chargecard img{
-    width:250px;
-    height:180px;
-    object-fit:contain;
+.i-2{
+     height: 400px;
+    width: 350px;
+    text-align: center;
+    font-weight: 200;
 }
-
-.chargecard h2{
-    margin-top:25px;
-    color:#424242;
-    font-size:28px;
+.i-2 img{
+    height: 200px;
+    width: 300px;
 }
-
-.chargecard p{
-    margin-top:15px;
-    color:#666;
-    line-height:28px;
-    font-size:17px;
+.i-2 h2{
+    color: rgba(0, 0, 0, 0.714);
+   
 }
-
-
-
-
+.i-2 p{
+     color: rgba(83, 80, 80, 0.847);
+}
+.i-3{
+     height: 400px;
+    width: 350px;
+    text-align: center;
+    font-weight: 200;
+}
+.i-3 img{
+    height: 200px;
+    width: 300px;
+}
+.i-3 h2{
+    color: rgba(0, 0, 0, 0.714);
+    width: 300px;
+}
+.i-3 p{
+     color: rgba(83, 80, 80, 0.847);
+}
